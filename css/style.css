@@ -1,16 +1,9 @@
-@font-face {
-  font-family: "viga-local";
-  src: url(../fonts/Viga.ttf) format("truetype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
+/* All */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "viga-local";
+  font-family: system-ui, sans-serif;
 }
 
 :root {
